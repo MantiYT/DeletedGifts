@@ -1,0 +1,2 @@
+# Calculator 27
+Android Java calculator. Upload all project files including .github/workflows/build.yml to GitHub. Open Actions → Build APK → Run workflow (or push a commit). Download Calculator27-APK from Artifacts, unzip and install the debug APK. Local build: JDK 17, Android SDK 35, Gradle 8.9; run gradle assembleDebug. This prototype is not an official Apple application. Build has not been tested.
